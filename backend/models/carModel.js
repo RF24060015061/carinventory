@@ -1,0 +1,11 @@
+const mongoose = require("mongoose");
+
+const carSchema = new mongoose.Schema({
+  make: String,
+  model: String,
+  registrationNumber: String,
+  currentOwner: String,
+  year: Number,
+});
+
+module.exports = mongoose.model("Car", carSchema);
